@@ -1,0 +1,19 @@
+{
+  "name": "task-manager-backend",
+  "version": "1.0.0",
+  "description": "Backend for task manager application with role based authentication.",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rosario1424/task-manager-backend.git"
+  },
+  "author": "Divia Rozario",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/rosario1424/task-manager-backend/issues"
+  },
+  "homepage": "https://github.com/rosario1424/task-manager-backend#readme"
+}
